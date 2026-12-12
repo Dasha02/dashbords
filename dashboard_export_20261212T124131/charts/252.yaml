@@ -1,0 +1,166 @@
+slice_name: Интенсивность тревог по часам и типам объектов
+description: null
+certified_by: null
+certification_details: null
+viz_type: heatmap_v2
+params:
+  datasource: 26__table
+  viz_type: heatmap_v2
+  slice_id: 252
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: created_date
+  time_grain_sqla: PT1H
+  groupby: object_name
+  metric:
+    aggregate: COUNT
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: id
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 801
+      is_certified: false
+      is_dttm: false
+      partition_transform_is_monotonic: false
+      partition_value_transform: null
+      python_date_format: null
+      type: BIGINT
+      type_generic: 0
+      uuid: 62245c46-0376-496b-9228-a86068f6b4b2
+      verbose_name: null
+      warning_markdown: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: кол-во тревог
+    optionName: metric_qoobnd5b77_791bjh212ti
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: created_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_htx8f9nkf7m_pps20i8w0y8
+  - expressionType: SIMPLE
+    subject: send_alarm
+    operator: IS TRUE
+    operatorId: IS_TRUE
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_klew0afplkd_fir4qhpiivk
+  row_limit: 10000
+  normalize_across: heatmap
+  legend_type: continuous
+  linear_color_scheme: pink_grey
+  border_color:
+    a: 1
+    b: 0
+    g: 0
+    r: 0
+  border_width: 0
+  xscale_interval: -1
+  yscale_interval: -1
+  left_margin: auto
+  bottom_margin: auto
+  value_bounds:
+  - null
+  - null
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  show_legend: true
+  show_percentage: true
+  show_values: true
+  normalized: false
+  extra_form_data: {}
+  dashboards:
+  - 28
+query_context: '{"datasource": {"id": 26, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "created_date", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "send_alarm", "op": "IS TRUE"}], "extras": {"time_grain_sqla": "PT1H", "having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": [{"timeGrain": "PT1H", "columnType":
+  "BASE_AXIS", "sqlExpression": "created_date", "label": "created_date", "expressionType":
+  "SQL", "isColumnReference": true}, "object_name"], "metrics": [{"aggregate": "COUNT",
+  "column": {"advanced_data_type": null, "certification_details": null, "certified_by":
+  null, "column_name": "id", "description": null, "expression": null, "filterable":
+  true, "groupby": true, "id": 801, "is_certified": false, "is_dttm": false, "partition_transform_is_monotonic":
+  false, "partition_value_transform": null, "python_date_format": null, "type": "BIGINT",
+  "type_generic": 0, "uuid": "62245c46-0376-496b-9228-a86068f6b4b2", "verbose_name":
+  null, "warning_markdown": null}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": true, "label": "\u043a\u043e\u043b-\u0432\u043e \u0442\u0440\u0435\u0432\u043e\u0433",
+  "optionName": "metric_qoobnd5b77_791bjh212ti", "sqlExpression": null}], "orderby":
+  [], "annotation_layers": [], "row_limit": 10000, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [{"operation": "rank", "options": {"metric": "\u043a\u043e\u043b-\u0432\u043e
+  \u0442\u0440\u0435\u0432\u043e\u0433"}}]}], "form_data": {"datasource": "26__table",
+  "viz_type": "heatmap_v2", "slice_id": 252, "matrixify_enable": false, "matrixify_mode_columns":
+  "disabled", "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_all_sort_by_columns":
+  "a_to_z", "matrixify_topn_order_columns": true, "matrixify_show_column_headers":
+  true, "matrixify_fit_columns_dynamically": true, "matrixify_mode_rows": "disabled",
+  "matrixify_dimension_selection_mode_rows": "members", "matrixify_dimension_rows":
+  {"dimension": "", "values": []}, "matrixify_topn_value_rows": 10, "matrixify_all_sort_by_rows":
+  "a_to_z", "matrixify_topn_order_rows": true, "matrixify_show_row_labels": true,
+  "matrixify_row_height": 300, "matrixify_charts_per_row": 4, "matrixify_cell_title_template":
+  "", "x_axis": "created_date", "time_grain_sqla": "PT1H", "groupby": "object_name",
+  "metric": {"aggregate": "COUNT", "column": {"advanced_data_type": null, "certification_details":
+  null, "certified_by": null, "column_name": "id", "description": null, "expression":
+  null, "filterable": true, "groupby": true, "id": 801, "is_certified": false, "is_dttm":
+  false, "partition_transform_is_monotonic": false, "partition_value_transform": null,
+  "python_date_format": null, "type": "BIGINT", "type_generic": 0, "uuid": "62245c46-0376-496b-9228-a86068f6b4b2",
+  "verbose_name": null, "warning_markdown": null}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "\u043a\u043e\u043b-\u0432\u043e \u0442\u0440\u0435\u0432\u043e\u0433",
+  "optionName": "metric_qoobnd5b77_791bjh212ti", "sqlExpression": null}, "adhoc_filters":
+  [{"expressionType": "SIMPLE", "subject": "created_date", "operator": "TEMPORAL_RANGE",
+  "comparator": "No filter", "clause": "WHERE", "sqlExpression": null, "isExtra":
+  false, "isNew": false, "datasourceWarning": false, "filterOptionName": "filter_htx8f9nkf7m_pps20i8w0y8"},
+  {"expressionType": "SIMPLE", "subject": "send_alarm", "operator": "IS TRUE", "operatorId":
+  "IS_TRUE", "clause": "WHERE", "sqlExpression": null, "isExtra": false, "isNew":
+  false, "datasourceWarning": false, "filterOptionName": "filter_klew0afplkd_fir4qhpiivk"}],
+  "row_limit": 10000, "normalize_across": "heatmap", "legend_type": "continuous",
+  "linear_color_scheme": "pink_grey", "border_color": {"a": 1, "b": 0, "g": 0, "r":
+  0}, "border_width": 0, "xscale_interval": -1, "yscale_interval": -1, "left_margin":
+  "auto", "bottom_margin": "auto", "value_bounds": [null, null], "y_axis_format":
+  "SMART_NUMBER", "x_axis_time_format": "smart_date", "xAxisLabelRotation": 0, "show_legend":
+  true, "show_percentage": true, "show_values": true, "normalized": false, "extra_form_data":
+  {}, "dashboards": [28], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 898676fc-34cc-4587-b922-379b294019fa
+version: 1.0.0
+dataset_uuid: db950a1b-aaf9-4790-bbfb-6de9177d4701
+tags: []

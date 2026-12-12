@@ -1,0 +1,251 @@
+table_name: video_surveillance_alarm_analytics_D
+main_dttm_col: created_date
+currency_code_column: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: student_lab
+schema: public
+sql: "SELECT\n    cr.id AS record_id,\n    cr.created_date,\n    cr.send_alarm,\n\
+  \    cr.objects_count,\n\n    cam.id AS camera_id,\n    cam.name AS camera_name,\n\
+  \n    c.id AS counter_id,\n    c.name AS counter_name,\n\n    d.id AS detector_id,\n\
+  \    d.name AS detector_name,\n    d.label_ru AS detector_label,\n\n    cr.roi_id,\n\
+  \n    COALESCE(r.name, 'Весь кадр') AS roi_name\n\nFROM public.counter_records cr\n\
+  \nLEFT JOIN public.counters c\n    ON cr.counter_id = c.id\n\nLEFT JOIN public.cameras\
+  \ cam\n    ON c.camera_id = cam.id\n\nLEFT JOIN public.counter_detectors d\n   \
+  \ ON cr.counter_detector_id = d.id\n\nLEFT JOIN public.counter_rois r\n    ON cr.roi_id\
+  \ = r.id;"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+partition_column: null
+partition_mapped_column: null
+uuid: 46e4afc8-2749-471c-ae7e-c97c8d42b4fd
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 802f60cb-686a-4a23-bb5a-17df0d044b34
+columns:
+- column_name: detector_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 63a8793b-644e-4813-a80d-e3e82b10e015
+- column_name: counter_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: da021a2b-dc05-47f3-b12a-6bd509fe58d2
+- column_name: camera_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: b77cfa96-718e-401b-a230-0447b9df7258
+- column_name: record_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 0bd83e97-d29d-4bb8-ae90-50a57fcb29e3
+- column_name: detector_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 4fb7601e-2c79-4ad2-ae19-c5cbef337b30
+- column_name: counter_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: e095fcbd-957c-4d1b-b76e-a47c0992aee9
+- column_name: send_alarm
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: ce658ecf-c07a-4b7d-bf3a-914865359d0c
+- column_name: roi_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: b255de8f-2eff-4976-8da0-ce836a5497e0
+- column_name: detector_label
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 15d2792f-dbd8-4feb-a661-e2f6d10a54b4
+- column_name: objects_count
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 4e751223-9c5a-4d25-8e32-868d733ba909
+- column_name: created_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIMETZ
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: ae08dec8-3387-4365-821d-85c2952c297e
+- column_name: roi_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 52d0acd7-516d-4e5c-a623-aa9565b855f4
+- column_name: camera_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 522998fe-f2d6-4fad-be73-708adf5d5bc8
+version: 1.0.0
+database_uuid: fee7534e-1c85-4964-9af8-1effd8dd9075

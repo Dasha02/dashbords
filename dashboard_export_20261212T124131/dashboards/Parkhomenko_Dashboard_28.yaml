@@ -1,0 +1,1380 @@
+dashboard_title: Parkhomenko Dashboard
+description: null
+css: ''
+slug: null
+certified_by: null
+certification_details: ''
+published: true
+uuid: 5452bf0b-f836-4e2e-8e25-4ae3245e0ba5
+position:
+  CHART-explore-238-1:
+    children: []
+    id: CHART-explore-238-1
+    meta:
+      chartId: 1307792085
+      height: 23
+      sliceName: Всего тревог
+      uuid: eb092e90-35b9-4fe7-b428-4a5136740a03
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-lAMzdNs3SNh8dHAi35wXp
+    type: CHART
+  CHART-explore-245-1:
+    children: []
+    id: CHART-explore-245-1
+    meta:
+      chartId: 608906380
+      height: 23
+      sliceName: Активные камеры
+      uuid: 4778eb80-160f-47cb-b9d9-69919c93de34
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-lAMzdNs3SNh8dHAi35wXp
+    type: CHART
+  CHART-explore-246-1:
+    children: []
+    id: CHART-explore-246-1
+    meta:
+      chartId: 897680496
+      height: 23
+      sliceName: Активные счетчики
+      uuid: 9c70c45c-9d91-401a-bf12-12cb5d923b7f
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-lAMzdNs3SNh8dHAi35wXp
+    type: CHART
+  CHART-explore-247-1:
+    children: []
+    id: CHART-explore-247-1
+    meta:
+      chartId: 830936940
+      height: 15
+      sliceName: Количество обработанных кадров
+      uuid: 7a77101e-ad7b-43f2-ba02-59fe33dcd2a7
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-SCB0xmAcDmJc1FlxhMcyY
+    type: CHART
+  CHART-explore-248-1:
+    children: []
+    id: CHART-explore-248-1
+    meta:
+      chartId: 629517703
+      height: 15
+      sliceName: Всего рабочих мест
+      uuid: 1098b767-d83d-4943-9cf0-2e9b85ea7001
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-SCB0xmAcDmJc1FlxhMcyY
+    type: CHART
+  CHART-explore-249-1:
+    children: []
+    id: CHART-explore-249-1
+    meta:
+      chartId: 2073604139
+      height: 53
+      sliceName: Динамика тревог по часам
+      uuid: 530ca3e3-b69c-497f-a695-95293b9740b7
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-0NIWUAM8ovX_2G0Ot08-k
+    type: CHART
+  CHART-explore-250-1:
+    children: []
+    id: CHART-explore-250-1
+    meta:
+      chartId: 153519658
+      height: 50
+      sliceName: Количество тревог по типам объектов
+      uuid: 71c24b1f-74d5-4e37-ab48-e6afd12d26e8
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-A2EKm1jZbQ1AUH92UJ0NN
+    type: CHART
+  CHART-explore-251-1:
+    children: []
+    id: CHART-explore-251-1
+    meta:
+      chartId: 748345467
+      height: 50
+      sliceName: Распределение тревог по камерам
+      uuid: f01e5c3c-9b7f-46fd-a464-8af3f4e1c4a8
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-A2EKm1jZbQ1AUH92UJ0NN
+    type: CHART
+  CHART-explore-252-1:
+    children: []
+    id: CHART-explore-252-1
+    meta:
+      chartId: 988370746
+      height: 53
+      sliceName: Интенсивность тревог по часам и типам объектов
+      uuid: 898676fc-34cc-4587-b922-379b294019fa
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-0NIWUAM8ovX_2G0Ot08-k
+    type: CHART
+  CHART-explore-253-1:
+    children: []
+    id: CHART-explore-253-1
+    meta:
+      chartId: 1247971788
+      height: 50
+      sliceName: Динамика обнаружения объектов по часам
+      uuid: c585ec93-3392-468e-b5ec-20ebe411c913
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-YBzidb8jumtrxTvuOVU-g
+    type: CHART
+  CHART-explore-254-1:
+    children: []
+    id: CHART-explore-254-1
+    meta:
+      chartId: 70396172
+      height: 66
+      sliceName: Журнал тревожных событий
+      uuid: 4bea2644-7dc1-44ed-8874-1ab31cf3adc6
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-wiUK6P6aMfbUhSNqeGsgi
+    type: CHART
+  CHART-explore-256-1:
+    children: []
+    id: CHART-explore-256-1
+    meta:
+      chartId: 351887083
+      height: 50
+      sliceName: Доля кадров с обнаружением головы по рабочим местам
+      uuid: accc0fc6-104c-4254-a307-12842759b254
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-eEeHF8uDcsYLg0OXrIfhz
+    - COLUMN-JoSo2qfQ81jblx8RWQK9-
+    type: CHART
+  CHART-explore-257-1:
+    children: []
+    id: CHART-explore-257-1
+    meta:
+      chartId: 1171742164
+      height: 50
+      sliceName: Статистика занятости рабочих мест
+      uuid: b1b6c2db-5f11-4944-9557-e76a912c5306
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-eEeHF8uDcsYLg0OXrIfhz
+    type: CHART
+  CHART-explore-258-1:
+    children: []
+    id: CHART-explore-258-1
+    meta:
+      chartId: 339749605
+      height: 26
+      sliceName: Занятость рабочего места 1
+      uuid: b276f7b3-4d09-495e-967a-97c01f6e1844
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-UivoiTYw0iuVfSLumAzEK
+    type: CHART
+  CHART-explore-259-1:
+    children: []
+    id: CHART-explore-259-1
+    meta:
+      chartId: 744808643
+      height: 26
+      sliceName: Занятость рабочего места 2
+      uuid: 1aa097cc-22c9-4ac2-b456-63d1e38e2fb1
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-xWhrTVeICDmm7f5n75JEN
+    type: CHART
+  CHART-explore-260-1:
+    children: []
+    id: CHART-explore-260-1
+    meta:
+      chartId: 1611239836
+      height: 26
+      sliceName: Занятость рабочего места 3
+      uuid: 2ce2b838-610c-4a16-8fdd-5ea9d507ea28
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-pdFFI7hK99j_0gEgUx4wz
+    type: CHART
+  CHART-explore-262-1:
+    children: []
+    id: CHART-explore-262-1
+    meta:
+      chartId: 1770305950
+      height: 50
+      sliceName: Количество тревог по счётчикам
+      uuid: f208ec75-d0a7-40ec-8aae-49dd0143be74
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-B8-5s9exmRZw-ECIIa2AB
+    type: CHART
+  CHART-explore-263-1:
+    children: []
+    id: CHART-explore-263-1
+    meta:
+      chartId: 1504700607
+      height: 55
+      sliceName: Динамика обнаружения объектов по типам
+      uuid: a101a1f5-0e63-4994-9c90-5ca7def4f96a
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-3EP6sPYHhEfk2Dtb0pFRu
+    type: CHART
+  CHART-explore-277-1:
+    children: []
+    id: CHART-explore-277-1
+    meta:
+      chartId: 691732570
+      height: 19
+      sliceName: Пересечения людей
+      uuid: 9f49e088-8aeb-4fb6-8feb-0ef7e3689f41
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-iM5XLoHIUj6jRqHxRVjcT
+    type: CHART
+  CHART-explore-279-1:
+    children: []
+    id: CHART-explore-279-1
+    meta:
+      chartId: 1500222771
+      height: 19
+      sliceName: Пересечения автомобилей
+      uuid: ea459080-9234-47c7-8e38-9c8ea1fcb8e4
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-iM5XLoHIUj6jRqHxRVjcT
+    type: CHART
+  CHART-explore-280-1:
+    children: []
+    id: CHART-explore-280-1
+    meta:
+      chartId: 1399653503
+      height: 19
+      sliceName: Количество камер
+      uuid: 8df3388c-2c46-44b1-aeb0-77f455593d65
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-iM5XLoHIUj6jRqHxRVjcT
+    type: CHART
+  CHART-explore-281-1:
+    children: []
+    id: CHART-explore-281-1
+    meta:
+      chartId: 656591814
+      height: 41
+      sliceName: Распределение автомобилей по типам кузова
+      uuid: 3956e2eb-e55a-4b6c-81f4-65214319bc6e
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-39suM8Q0gtHShVe3Z5p90
+    type: CHART
+  CHART-explore-282-1:
+    children: []
+    id: CHART-explore-282-1
+    meta:
+      chartId: 1471155030
+      height: 50
+      sliceName: Распределение автомобилей по цветам
+      uuid: ae8d08b2-b80f-4042-a8d2-84b0b165bb49
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-KpXdCrbov72rlHMMoQKsK
+    type: CHART
+  CHART-explore-283-1:
+    children: []
+    id: CHART-explore-283-1
+    meta:
+      chartId: 2048131712
+      height: 50
+      sliceName: ТОП-10 моделей автомобилей
+      uuid: d24d78ca-45de-417c-9a09-aa3c9c1be1b5
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-KpXdCrbov72rlHMMoQKsK
+    type: CHART
+  CHART-explore-284-1:
+    children: []
+    id: CHART-explore-284-1
+    meta:
+      chartId: 585416099
+      height: 50
+      sliceName: Распределение людей по возрастным группам и полу
+      uuid: 9095cae3-2183-4302-9b6d-1565e14f2faa
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-s35UOK-gcUEuph7d5GuJ_
+    type: CHART
+  CHART-explore-285-1:
+    children: []
+    id: CHART-explore-285-1
+    meta:
+      chartId: 1500592780
+      height: 50
+      sliceName: Распределение цветов верхней одежды по полу
+      uuid: 28574b8d-9246-4f78-bfaa-d7554e47f18f
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    - ROW-s35UOK-gcUEuph7d5GuJ_
+    type: CHART
+  COLUMN-JoSo2qfQ81jblx8RWQK9-:
+    children:
+    - CHART-explore-256-1
+    id: COLUMN-JoSo2qfQ81jblx8RWQK9-
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - ROW-eEeHF8uDcsYLg0OXrIfhz
+    type: COLUMN
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER-8q8dL7iYTUDil4sqa4nQy:
+    children: []
+    id: HEADER-8q8dL7iYTUDil4sqa4nQy
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: Аналитика тревог
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: HEADER
+  HEADER-Ght-5Fub8VvQXFxMTuZ_z:
+    children: []
+    id: HEADER-Ght-5Fub8VvQXFxMTuZ_z
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: KPI
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: HEADER
+  HEADER-HU0UStS8WoL-krBKvP6ZJ:
+    children: []
+    id: HEADER-HU0UStS8WoL-krBKvP6ZJ
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: Аналитика рабочих мест
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: HEADER
+  HEADER-ScXA6r1aVAn2cvAMixfii:
+    children: []
+    id: HEADER-ScXA6r1aVAn2cvAMixfii
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: Аналитика объектов
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: HEADER
+  HEADER-eBmVEdS8n5D-7I1r_w3kK:
+    children: []
+    id: HEADER-eBmVEdS8n5D-7I1r_w3kK
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: Люди
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    type: HEADER
+  HEADER-n6zAe8mpAW3-wgPOK822c:
+    children: []
+    id: HEADER-n6zAe8mpAW3-wgPOK822c
+    meta:
+      background: BACKGROUND_TRANSPARENT
+      headerSize: MEDIUM_HEADER
+      text: Автомобили
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    type: HEADER
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: Parkhomenko Dashboard
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-0NIWUAM8ovX_2G0Ot08-k:
+    children:
+    - CHART-explore-249-1
+    - CHART-explore-252-1
+    id: ROW-0NIWUAM8ovX_2G0Ot08-k
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-39suM8Q0gtHShVe3Z5p90:
+    children:
+    - CHART-explore-281-1
+    id: ROW-39suM8Q0gtHShVe3Z5p90
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    type: ROW
+  ROW-3EP6sPYHhEfk2Dtb0pFRu:
+    children:
+    - CHART-explore-263-1
+    id: ROW-3EP6sPYHhEfk2Dtb0pFRu
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-A2EKm1jZbQ1AUH92UJ0NN:
+    children:
+    - CHART-explore-250-1
+    - CHART-explore-251-1
+    id: ROW-A2EKm1jZbQ1AUH92UJ0NN
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-B8-5s9exmRZw-ECIIa2AB:
+    children:
+    - CHART-explore-262-1
+    id: ROW-B8-5s9exmRZw-ECIIa2AB
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-KpXdCrbov72rlHMMoQKsK:
+    children:
+    - CHART-explore-282-1
+    - CHART-explore-283-1
+    id: ROW-KpXdCrbov72rlHMMoQKsK
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    type: ROW
+  ROW-SCB0xmAcDmJc1FlxhMcyY:
+    children:
+    - CHART-explore-248-1
+    - CHART-explore-247-1
+    id: ROW-SCB0xmAcDmJc1FlxhMcyY
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-UivoiTYw0iuVfSLumAzEK:
+    children:
+    - CHART-explore-258-1
+    id: ROW-UivoiTYw0iuVfSLumAzEK
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-YBzidb8jumtrxTvuOVU-g:
+    children:
+    - CHART-explore-253-1
+    id: ROW-YBzidb8jumtrxTvuOVU-g
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-eEeHF8uDcsYLg0OXrIfhz:
+    children:
+    - COLUMN-JoSo2qfQ81jblx8RWQK9-
+    - CHART-explore-257-1
+    id: ROW-eEeHF8uDcsYLg0OXrIfhz
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-iM5XLoHIUj6jRqHxRVjcT:
+    children:
+    - CHART-explore-277-1
+    - CHART-explore-279-1
+    - CHART-explore-280-1
+    id: ROW-iM5XLoHIUj6jRqHxRVjcT
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    type: ROW
+  ROW-lAMzdNs3SNh8dHAi35wXp:
+    children:
+    - CHART-explore-245-1
+    - CHART-explore-246-1
+    - CHART-explore-238-1
+    id: ROW-lAMzdNs3SNh8dHAi35wXp
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-pdFFI7hK99j_0gEgUx4wz:
+    children:
+    - CHART-explore-260-1
+    id: ROW-pdFFI7hK99j_0gEgUx4wz
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-s35UOK-gcUEuph7d5GuJ_:
+    children:
+    - CHART-explore-284-1
+    - CHART-explore-285-1
+    id: ROW-s35UOK-gcUEuph7d5GuJ_
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    type: ROW
+  ROW-wiUK6P6aMfbUhSNqeGsgi:
+    children:
+    - CHART-explore-254-1
+    id: ROW-wiUK6P6aMfbUhSNqeGsgi
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  ROW-xWhrTVeICDmm7f5n75JEN:
+    children:
+    - CHART-explore-259-1
+    id: ROW-xWhrTVeICDmm7f5n75JEN
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    type: ROW
+  TAB-JiY2SnecsMmyNgv6f8nwc:
+    children:
+    - HEADER-Ght-5Fub8VvQXFxMTuZ_z
+    - ROW-SCB0xmAcDmJc1FlxhMcyY
+    - ROW-lAMzdNs3SNh8dHAi35wXp
+    - HEADER-8q8dL7iYTUDil4sqa4nQy
+    - ROW-0NIWUAM8ovX_2G0Ot08-k
+    - ROW-A2EKm1jZbQ1AUH92UJ0NN
+    - ROW-B8-5s9exmRZw-ECIIa2AB
+    - HEADER-ScXA6r1aVAn2cvAMixfii
+    - ROW-YBzidb8jumtrxTvuOVU-g
+    - ROW-3EP6sPYHhEfk2Dtb0pFRu
+    - HEADER-HU0UStS8WoL-krBKvP6ZJ
+    - ROW-eEeHF8uDcsYLg0OXrIfhz
+    - ROW-UivoiTYw0iuVfSLumAzEK
+    - ROW-xWhrTVeICDmm7f5n75JEN
+    - ROW-pdFFI7hK99j_0gEgUx4wz
+    - ROW-wiUK6P6aMfbUhSNqeGsgi
+    id: TAB-JiY2SnecsMmyNgv6f8nwc
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: Система видеонаблюдения
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    type: TAB
+  TAB-L6ZuJv7-G9Mypo7eDRRLS:
+    children:
+    - ROW-iM5XLoHIUj6jRqHxRVjcT
+    - HEADER-n6zAe8mpAW3-wgPOK822c
+    - ROW-39suM8Q0gtHShVe3Z5p90
+    - ROW-KpXdCrbov72rlHMMoQKsK
+    - HEADER-eBmVEdS8n5D-7I1r_w3kK
+    - ROW-s35UOK-gcUEuph7d5GuJ_
+    id: TAB-L6ZuJv7-G9Mypo7eDRRLS
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: Пересечение линий
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-yEz9dNjLU2KM6fk0WQRM5
+    type: TAB
+  TABS-yEz9dNjLU2KM6fk0WQRM5:
+    children:
+    - TAB-JiY2SnecsMmyNgv6f8nwc
+    - TAB-L6ZuJv7-G9Mypo7eDRRLS
+    id: TABS-yEz9dNjLU2KM6fk0WQRM5
+    meta: {}
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: TABS
+metadata:
+  chart_configuration:
+    '2073604139':
+      id: 2073604139
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '153519658':
+      id: 153519658
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '748345467':
+      id: 748345467
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '1247971788':
+      id: 1247971788
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '70396172':
+      id: 70396172
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '351887083':
+      id: 351887083
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '1171742164':
+      id: 1171742164
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '339749605':
+      id: 339749605
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '744808643':
+      id: 744808643
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '1611239836':
+      id: 1611239836
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '1770305950':
+      id: 1770305950
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '1504700607':
+      id: 1504700607
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '656591814':
+      id: 656591814
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 1471155030
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '1471155030':
+      id: 1471155030
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 2048131712
+        - 585416099
+        - 1500592780
+    '2048131712':
+      id: 2048131712
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 585416099
+        - 1500592780
+    '585416099':
+      id: 585416099
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 1500592780
+    '1500592780':
+      id: 1500592780
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1307792085
+        - 608906380
+        - 897680496
+        - 830936940
+        - 629517703
+        - 2073604139
+        - 153519658
+        - 748345467
+        - 988370746
+        - 1247971788
+        - 70396172
+        - 351887083
+        - 1171742164
+        - 339749605
+        - 744808643
+        - 1611239836
+        - 1770305950
+        - 1504700607
+        - 691732570
+        - 1500222771
+        - 1399653503
+        - 656591814
+        - 1471155030
+        - 2048131712
+        - 585416099
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 1307792085
+    - 608906380
+    - 897680496
+    - 830936940
+    - 629517703
+    - 2073604139
+    - 153519658
+    - 748345467
+    - 988370746
+    - 1247971788
+    - 70396172
+    - 351887083
+    - 1171742164
+    - 339749605
+    - 744808643
+    - 1611239836
+    - 1770305950
+    - 1504700607
+    - 691732570
+    - 1500222771
+    - 1399653503
+    - 656591814
+    - 1471155030
+    - 2048131712
+    - 585416099
+    - 1500592780
+  native_filter_configuration: []
+  chart_customization_config: []
+  expand_all_slices: false
+  timed_refresh_immune_slices: []
+  default_filters: '{}'
+  expanded_slices: {}
+  refresh_frequency: 0
+  color_scheme: ''
+  label_colors: {}
+  cross_filters_enabled: true
+  shared_label_colors:
+  - count
+  - Автомобиль
+  - Голова
+  - Занятость места
+  - Коробка
+  - Силуэт
+  - Строительный мусор
+  - Сумка
+  map_label_colors:
+    кол-во тревожных записей: '#EA0B8C'
+    кол-во записей по типу объекта: '#EA0B8C'
+    occupancy_rate: '#EA0B8C'
+    count: '#EA0B8C'
+    кол-во тревог: '#EA0B8C'
+    Вход в офис: '#6C838E'
+    Коридор: '#29ABE2'
+    Опенспейс: '#33D9C1'
+    Турникеты: '#9DACB9'
+    B: '#6C838E'
+    cab: '#29ABE2'
+    crossover: '#33D9C1'
+    hatchback: '#9DACB9'
+    minibus: '#7560AA'
+    minivan: '#2D5584'
+    sedan: '#831C4A'
+    suv: '#333D47'
+    wagon: '#AC2077'
+  color_scheme_domain: []
+theme_uuid: null
+version: 1.0.0
+tags: []

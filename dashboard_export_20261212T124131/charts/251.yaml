@@ -1,0 +1,126 @@
+slice_name: Распределение тревог по камерам
+description: null
+certified_by: null
+certification_details: null
+viz_type: treemap_v2
+params:
+  datasource: 46__table
+  viz_type: treemap_v2
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - camera_name
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: record_id
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 1056
+      is_certified: false
+      is_dttm: false
+      partition_transform_is_monotonic: false
+      partition_value_transform: null
+      python_date_format: null
+      type: LONGINTEGER
+      type_generic: 0
+      uuid: 84be87f7-d3f5-4444-810d-4024d34d22ab
+      verbose_name: null
+      warning_markdown: null
+    aggregate: COUNT
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: кол-во тревог
+    optionName: metric_e42vo74hquf_3z1szu35qrq
+  row_limit: 10000
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: send_alarm
+    operator: IS TRUE
+    operatorId: IS_TRUE
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_v4g2cguhei8_dbnevyrcice
+  color_scheme: lyftColors
+  show_labels: true
+  show_upper_labels: true
+  label_type: key_value
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 28
+query_context: '{"datasource": {"id": 46, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "send_alarm", "op": "IS TRUE"}], "extras": {"having": "",
+  "where": ""}, "applied_time_extras": {}, "columns": ["camera_name"], "metrics":
+  [{"expressionType": "SIMPLE", "column": {"advanced_data_type": null, "certification_details":
+  null, "certified_by": null, "column_name": "record_id", "description": null, "expression":
+  null, "filterable": true, "groupby": true, "id": 1056, "is_certified": false, "is_dttm":
+  false, "partition_transform_is_monotonic": false, "partition_value_transform": null,
+  "python_date_format": null, "type": "LONGINTEGER", "type_generic": 0, "uuid": "84be87f7-d3f5-4444-810d-4024d34d22ab",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "COUNT", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": true, "label": "\u043a\u043e\u043b-\u0432\u043e
+  \u0442\u0440\u0435\u0432\u043e\u0433", "optionName": "metric_e42vo74hquf_3z1szu35qrq"}],
+  "orderby": [["camera_name", true]], "annotation_layers": [], "row_limit": 10000,
+  "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}}], "form_data": {"datasource":
+  "46__table", "viz_type": "treemap_v2", "matrixify_enable": false, "matrixify_mode_columns":
+  "disabled", "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_all_sort_by_columns":
+  "a_to_z", "matrixify_topn_order_columns": true, "matrixify_show_column_headers":
+  true, "matrixify_fit_columns_dynamically": true, "matrixify_mode_rows": "disabled",
+  "matrixify_dimension_selection_mode_rows": "members", "matrixify_dimension_rows":
+  {"dimension": "", "values": []}, "matrixify_topn_value_rows": 10, "matrixify_all_sort_by_rows":
+  "a_to_z", "matrixify_topn_order_rows": true, "matrixify_show_row_labels": true,
+  "matrixify_row_height": 300, "matrixify_charts_per_row": 4, "matrixify_cell_title_template":
+  "", "groupby": ["camera_name"], "metric": {"expressionType": "SIMPLE", "column":
+  {"advanced_data_type": null, "certification_details": null, "certified_by": null,
+  "column_name": "record_id", "description": null, "expression": null, "filterable":
+  true, "groupby": true, "id": 1056, "is_certified": false, "is_dttm": false, "partition_transform_is_monotonic":
+  false, "partition_value_transform": null, "python_date_format": null, "type": "LONGINTEGER",
+  "type_generic": 0, "uuid": "84be87f7-d3f5-4444-810d-4024d34d22ab", "verbose_name":
+  null, "warning_markdown": null}, "aggregate": "COUNT", "sqlExpression": null, "datasourceWarning":
+  false, "hasCustomLabel": true, "label": "\u043a\u043e\u043b-\u0432\u043e \u0442\u0440\u0435\u0432\u043e\u0433",
+  "optionName": "metric_e42vo74hquf_3z1szu35qrq"}, "row_limit": 10000, "adhoc_filters":
+  [{"expressionType": "SIMPLE", "subject": "send_alarm", "operator": "IS TRUE", "operatorId":
+  "IS_TRUE", "clause": "WHERE", "sqlExpression": null, "isExtra": false, "isNew":
+  false, "datasourceWarning": false, "filterOptionName": "filter_v4g2cguhei8_dbnevyrcice"}],
+  "color_scheme": "lyftColors", "show_labels": true, "show_upper_labels": true, "label_type":
+  "key_value", "number_format": "SMART_NUMBER", "date_format": "smart_date", "extra_form_data":
+  {}, "dashboards": [28], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: f01e5c3c-9b7f-46fd-a464-8af3f4e1c4a8
+version: 1.0.0
+dataset_uuid: 1b5110e9-ed61-4e5a-8e3b-acc7fb9c382d
+tags: []

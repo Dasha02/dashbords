@@ -1,0 +1,157 @@
+slice_name: Журнал тревожных событий
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  groupby:
+  - created_date
+  - camera_name
+  - counter_name
+  - detector_name
+  - roi_id
+  - objects_count
+  - send_alarm
+  time_grain_sqla: PT1H
+  metrics: []
+  percent_metrics: []
+  order_desc: true
+  percent_metric_calculation: row_limit
+  show_totals: false
+  totals_aggregate: ORIGINAL
+  datasource: 46__table
+  viz_type: table
+  slice_id: 254
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 3
+  matrixify_cell_title_template: ''
+  query_mode: raw
+  temporal_columns_lookup:
+    record_id: false
+    created_date: true
+    send_alarm: false
+    objects_count: false
+    object_name: false
+    camera_id: false
+    camera_name: false
+    counter_id: false
+    counter_name: false
+    detector_id: false
+    detector_name: false
+    detector_label: false
+    roi_id: false
+  all_columns:
+  - created_date
+  - camera_name
+  - counter_name
+  - detector_name
+  - roi_id
+  - objects_count
+  - send_alarm
+  adhoc_filters:
+  - clause: WHERE
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_zcakh7jznod_4engvsuck2j
+    isExtra: false
+    isNew: false
+    operator: IS TRUE
+    operatorId: IS_TRUE
+    sqlExpression: null
+    subject: send_alarm
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: created_date
+  order_by_cols:
+  - '["created_date", false]'
+  server_pagination: true
+  server_page_length: 10
+  row_limit: 1000
+  table_timestamp_format: smart_date
+  page_length: null
+  include_search: false
+  allow_rearrange_columns: false
+  allow_render_html: true
+  header_groups: []
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 28
+query_context: '{"datasource": {"id": 46, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "send_alarm", "op": "IS TRUE"}, {"col": "created_date", "op":
+  "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"time_grain_sqla": "PT1H", "having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": ["created_date", "camera_name",
+  "counter_name", "detector_name", "roi_id", "objects_count", "send_alarm"], "orderby":
+  [["created_date", false]], "annotation_layers": [], "row_limit": 10, "row_offset":
+  0, "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [], "time_offsets": []}, {"filters": [{"col": "send_alarm", "op": "IS TRUE"}, {"col":
+  "created_date", "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"time_grain_sqla":
+  "PT1H", "having": "", "where": ""}, "applied_time_extras": {}, "columns": ["created_date",
+  "camera_name", "counter_name", "detector_name", "roi_id", "objects_count", "send_alarm"],
+  "orderby": [["created_date", false]], "annotation_layers": [], "row_limit": 1000,
+  "row_offset": 0, "series_limit": 0, "group_others_when_limit_reached": false, "order_desc":
+  true, "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [], "time_offsets": [], "is_rowcount": true}], "form_data": {"groupby": ["created_date",
+  "camera_name", "counter_name", "detector_name", "roi_id", "objects_count", "send_alarm"],
+  "time_grain_sqla": "PT1H", "metrics": [], "percent_metrics": [], "order_desc": true,
+  "percent_metric_calculation": "row_limit", "show_totals": false, "totals_aggregate":
+  "ORIGINAL", "datasource": "46__table", "viz_type": "table", "slice_id": 254, "matrixify_enable":
+  false, "matrixify_mode_columns": "disabled", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_all_sort_by_columns": "a_to_z", "matrixify_topn_order_columns": true,
+  "matrixify_show_column_headers": true, "matrixify_fit_columns_dynamically": true,
+  "matrixify_mode_rows": "disabled", "matrixify_dimension_selection_mode_rows": "members",
+  "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_all_sort_by_rows": "a_to_z", "matrixify_topn_order_rows": true, "matrixify_show_row_labels":
+  true, "matrixify_row_height": 300, "matrixify_charts_per_row": 3, "matrixify_cell_title_template":
+  "", "query_mode": "raw", "temporal_columns_lookup": {"record_id": false, "created_date":
+  true, "send_alarm": false, "objects_count": false, "object_name": false, "camera_id":
+  false, "camera_name": false, "counter_id": false, "counter_name": false, "detector_id":
+  false, "detector_name": false, "detector_label": false, "roi_id": false}, "all_columns":
+  ["created_date", "camera_name", "counter_name", "detector_name", "roi_id", "objects_count",
+  "send_alarm"], "adhoc_filters": [{"clause": "WHERE", "datasourceWarning": false,
+  "expressionType": "SIMPLE", "filterOptionName": "filter_zcakh7jznod_4engvsuck2j",
+  "isExtra": false, "isNew": false, "operator": "IS TRUE", "operatorId": "IS_TRUE",
+  "sqlExpression": null, "subject": "send_alarm"}, {"clause": "WHERE", "comparator":
+  "No filter", "expressionType": "SIMPLE", "operator": "TEMPORAL_RANGE", "subject":
+  "created_date"}], "order_by_cols": ["[\"created_date\", false]"], "server_pagination":
+  true, "server_page_length": 10, "row_limit": 1000, "table_timestamp_format": "smart_date",
+  "page_length": null, "include_search": false, "allow_rearrange_columns": false,
+  "allow_render_html": true, "header_groups": [], "show_cell_bars": true, "align_pn":
+  false, "color_pn": true, "comparison_color_enabled": false, "comparison_color_scheme":
+  "Green", "comparison_type": "values", "extra_form_data": {}, "dashboards": [28],
+  "force": false, "result_format": "json", "result_type": "full", "include_time":
+  false}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 4bea2644-7dc1-44ed-8874-1ab31cf3adc6
+version: 1.0.0
+dataset_uuid: 1b5110e9-ed61-4e5a-8e3b-acc7fb9c382d
+tags: []

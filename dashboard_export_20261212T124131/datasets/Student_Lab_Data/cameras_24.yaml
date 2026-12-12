@@ -1,0 +1,147 @@
+table_name: cameras
+main_dttm_col: created_date
+currency_code_column: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: student_lab
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+partition_column: null
+partition_mapped_column: null
+uuid: 5e0da3b6-da1b-4eb2-bca2-c21e40aeef02
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: f50db5cb-ed58-4ff8-b5e6-151b3c3fdd20
+columns:
+- column_name: modified_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITH TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 1716d4ea-da28-43e7-877c-5165329c731b
+- column_name: created_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITH TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 5dc842ed-b1ae-4224-8e8a-5b128ed6948d
+- column_name: is_active
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 0cdeac46-60a2-4f36-80d0-776dae889ca2
+- column_name: id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 5ee406e7-c4ed-4b2e-b4d2-4fea00cc1f13
+- column_name: url
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: e4e06e8c-d4e4-4d4c-9663-d89f17982046
+- column_name: comment
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 8e7f6ec0-d0ba-4fb1-9399-aafb43f33c93
+- column_name: name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 4d96086e-2776-4da4-be06-7626ea3fc77a
+version: 1.0.0
+database_uuid: fee7534e-1c85-4964-9af8-1effd8dd9075

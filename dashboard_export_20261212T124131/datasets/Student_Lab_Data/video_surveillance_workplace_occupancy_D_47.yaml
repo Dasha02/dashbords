@@ -1,0 +1,252 @@
+table_name: video_surveillance_workplace_occupancy_D
+main_dttm_col: created_date
+currency_code_column: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: student_lab
+schema: public
+sql: "\nSELECT\n    cr.id AS record_id,\n    cr.created_date,\n    DATE_TRUNC('hour',\
+  \ cr.created_date) AS record_hour,\n\n    cr.counter_id,\n    c.name AS counter_name,\n\
+  \n    cr.counter_detector_id,\n    d.name AS detector_name,\n    d.label_ru AS detector_label,\n\
+  \n    cr.roi_id,\n    r.name AS roi_name,\n\n    cr.objects_count,\n\n    CASE\n\
+  \        WHEN cr.objects_count > 0 THEN 1\n        ELSE 0\n    END AS head_detected,\n\
+  \n    CASE\n        WHEN cr.objects_count = 0 THEN 1\n        ELSE 0\n    END AS\
+  \ head_not_detected\n\nFROM public.counter_records cr\n\nLEFT JOIN public.counters\
+  \ c\n    ON cr.counter_id = c.id\n\nLEFT JOIN public.counter_detectors d\n    ON\
+  \ cr.counter_detector_id = d.id\n\nLEFT JOIN public.counter_rois r\n    ON cr.roi_id\
+  \ = r.id\n\nWHERE\n    d.name = 'head'\n    AND c.name = 'Счетчик опенспейса'\n"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+partition_column: null
+partition_mapped_column: null
+uuid: cc40973a-f7ba-4176-982b-4f9cd8245b8a
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 8f3ddb48-2829-4d56-bdb7-c916c739f8cf
+columns:
+- column_name: record_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: ff842c6c-e18a-4008-ae0a-04be3d01ee8b
+- column_name: counter_detector_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 2a06884a-9072-405e-9335-52891f107a75
+- column_name: detector_label
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 3d3f0874-c80e-40ee-998e-8301af22652d
+- column_name: detector_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 0a61c0c2-8b26-4d50-ae80-f6adf2aaf759
+- column_name: counter_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 05d5a49b-b6c7-409f-8d51-0582ccfe1118
+- column_name: record_hour
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIMETZ
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: e9faf0dc-0db0-44d2-9ca2-1ab544b3bf32
+- column_name: head_detected
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: d1235005-a540-468c-9a5a-294a4b5fe994
+- column_name: objects_count
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 206ee977-481b-4906-be45-38f4dba8ddf0
+- column_name: counter_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: bd73d866-3136-410d-a10e-fc34ea7bc52a
+- column_name: roi_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 208d9324-27f5-48c3-8f01-32e413e3d6a5
+- column_name: created_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIMETZ
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: f6948cb3-b451-41d1-9c2d-2bb5f4c93f1d
+- column_name: roi_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 78de36a6-5257-4f2c-96b3-bcb99d3d42ad
+- column_name: head_not_detected
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  partition_value_transform: null
+  partition_transform_is_monotonic: false
+  uuid: 5a5f367b-52e7-485a-bbaa-b295a5aec949
+version: 1.0.0
+database_uuid: fee7534e-1c85-4964-9af8-1effd8dd9075

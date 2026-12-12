@@ -1,0 +1,211 @@
+slice_name: Статистика занятости рабочих мест
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 47__table
+  viz_type: table
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 3
+  matrixify_cell_title_template: ''
+  query_mode: aggregate
+  groupby:
+  - roi_name
+  time_grain_sqla: P1D
+  temporal_columns_lookup:
+    record_id: false
+    created_date: true
+    record_hour: true
+    counter_id: false
+    counter_name: false
+    counter_detector_id: false
+    detector_name: false
+    detector_label: false
+    roi_id: false
+    roi_name: false
+    objects_count: false
+    head_detected: false
+    head_not_detected: false
+  metrics:
+  - expressionType: SQL
+    sqlExpression: COUNT(record_id)
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Количество проверок
+    optionName: metric_g4b03avc4wr_h8cgyfz4bai
+  - expressionType: SQL
+    sqlExpression: SUM(head_detected)
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Количество обнаружений головы
+    optionName: metric_heb7yejubtd_tn0e4xlj8zc
+  - expressionType: SQL
+    sqlExpression: SUM(head_not_detected)
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Количество кадров без обнаружения головы
+    optionName: metric_moilacezym_uuzrdth6gj
+  - expressionType: SQL
+    sqlExpression: '100.0 * SUM(head_detected)
+
+      /
+
+      NULLIF(COUNT(record_id), 0)'
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Доля кадров с обнаружением головы
+    optionName: metric_9i84lx93lqs_80cjg389vf
+  - expressionType: SQL
+    sqlExpression: '100.0 * SUM(head_not_detected)
+
+      /
+
+      NULLIF(COUNT(record_id), 0)'
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Доля кадров без обнаружения головы
+    optionName: metric_opaq852bjo_t9ktq6p5g9
+  all_columns: []
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    subject: created_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  order_by_cols: []
+  order_desc: true
+  server_pagination: false
+  server_page_length: 10
+  row_limit: 10000
+  percent_metric_calculation: row_limit
+  show_totals: false
+  totals_aggregate: ORIGINAL
+  table_timestamp_format: smart_date
+  include_search: false
+  allow_rearrange_columns: false
+  allow_render_html: true
+  header_groups: []
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 28
+query_context: '{"datasource": {"id": 47, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "created_date", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"time_grain_sqla": "P1D", "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": ["roi_name"], "metrics": [{"expressionType": "SQL", "sqlExpression":
+  "COUNT(record_id)", "column": null, "aggregate": null, "datasourceWarning": false,
+  "hasCustomLabel": true, "label": "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e
+  \u043f\u0440\u043e\u0432\u0435\u0440\u043e\u043a", "optionName": "metric_g4b03avc4wr_h8cgyfz4bai"},
+  {"expressionType": "SQL", "sqlExpression": "SUM(head_detected)", "column": null,
+  "aggregate": null, "datasourceWarning": false, "hasCustomLabel": true, "label":
+  "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0439
+  \u0433\u043e\u043b\u043e\u0432\u044b", "optionName": "metric_heb7yejubtd_tn0e4xlj8zc"},
+  {"expressionType": "SQL", "sqlExpression": "SUM(head_not_detected)", "column": null,
+  "aggregate": null, "datasourceWarning": false, "hasCustomLabel": true, "label":
+  "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u043a\u0430\u0434\u0440\u043e\u0432
+  \u0431\u0435\u0437 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f
+  \u0433\u043e\u043b\u043e\u0432\u044b", "optionName": "metric_moilacezym_uuzrdth6gj"},
+  {"expressionType": "SQL", "sqlExpression": "100.0 * SUM(head_detected)\n/\nNULLIF(COUNT(record_id),
+  0)", "column": null, "aggregate": null, "datasourceWarning": false, "hasCustomLabel":
+  true, "label": "\u0414\u043e\u043b\u044f \u043a\u0430\u0434\u0440\u043e\u0432 \u0441
+  \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0435\u043c \u0433\u043e\u043b\u043e\u0432\u044b",
+  "optionName": "metric_9i84lx93lqs_80cjg389vf"}, {"expressionType": "SQL", "sqlExpression":
+  "100.0 * SUM(head_not_detected)\n/\nNULLIF(COUNT(record_id), 0)", "column": null,
+  "aggregate": null, "datasourceWarning": false, "hasCustomLabel": true, "label":
+  "\u0414\u043e\u043b\u044f \u043a\u0430\u0434\u0440\u043e\u0432 \u0431\u0435\u0437
+  \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f \u0433\u043e\u043b\u043e\u0432\u044b",
+  "optionName": "metric_opaq852bjo_t9ktq6p5g9"}], "orderby": [[{"expressionType":
+  "SQL", "sqlExpression": "COUNT(record_id)", "column": null, "aggregate": null, "datasourceWarning":
+  false, "hasCustomLabel": true, "label": "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e
+  \u043f\u0440\u043e\u0432\u0435\u0440\u043e\u043a", "optionName": "metric_g4b03avc4wr_h8cgyfz4bai"},
+  false]], "annotation_layers": [], "row_limit": 10000, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [], "time_offsets": []}], "form_data": {"datasource": "47__table",
+  "viz_type": "table", "matrixify_enable": false, "matrixify_mode_columns": "disabled",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_all_sort_by_columns":
+  "a_to_z", "matrixify_topn_order_columns": true, "matrixify_show_column_headers":
+  true, "matrixify_fit_columns_dynamically": true, "matrixify_mode_rows": "disabled",
+  "matrixify_dimension_selection_mode_rows": "members", "matrixify_dimension_rows":
+  {"dimension": "", "values": []}, "matrixify_topn_value_rows": 10, "matrixify_all_sort_by_rows":
+  "a_to_z", "matrixify_topn_order_rows": true, "matrixify_show_row_labels": true,
+  "matrixify_row_height": 300, "matrixify_charts_per_row": 3, "matrixify_cell_title_template":
+  "", "query_mode": "aggregate", "groupby": ["roi_name"], "time_grain_sqla": "P1D",
+  "temporal_columns_lookup": {"record_id": false, "created_date": true, "record_hour":
+  true, "counter_id": false, "counter_name": false, "counter_detector_id": false,
+  "detector_name": false, "detector_label": false, "roi_id": false, "roi_name": false,
+  "objects_count": false, "head_detected": false, "head_not_detected": false}, "metrics":
+  [{"expressionType": "SQL", "sqlExpression": "COUNT(record_id)", "column": null,
+  "aggregate": null, "datasourceWarning": false, "hasCustomLabel": true, "label":
+  "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u043f\u0440\u043e\u0432\u0435\u0440\u043e\u043a",
+  "optionName": "metric_g4b03avc4wr_h8cgyfz4bai"}, {"expressionType": "SQL", "sqlExpression":
+  "SUM(head_detected)", "column": null, "aggregate": null, "datasourceWarning": false,
+  "hasCustomLabel": true, "label": "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e
+  \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0439 \u0433\u043e\u043b\u043e\u0432\u044b",
+  "optionName": "metric_heb7yejubtd_tn0e4xlj8zc"}, {"expressionType": "SQL", "sqlExpression":
+  "SUM(head_not_detected)", "column": null, "aggregate": null, "datasourceWarning":
+  false, "hasCustomLabel": true, "label": "\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e
+  \u043a\u0430\u0434\u0440\u043e\u0432 \u0431\u0435\u0437 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f
+  \u0433\u043e\u043b\u043e\u0432\u044b", "optionName": "metric_moilacezym_uuzrdth6gj"},
+  {"expressionType": "SQL", "sqlExpression": "100.0 * SUM(head_detected)\n/\nNULLIF(COUNT(record_id),
+  0)", "column": null, "aggregate": null, "datasourceWarning": false, "hasCustomLabel":
+  true, "label": "\u0414\u043e\u043b\u044f \u043a\u0430\u0434\u0440\u043e\u0432 \u0441
+  \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u0435\u043c \u0433\u043e\u043b\u043e\u0432\u044b",
+  "optionName": "metric_9i84lx93lqs_80cjg389vf"}, {"expressionType": "SQL", "sqlExpression":
+  "100.0 * SUM(head_not_detected)\n/\nNULLIF(COUNT(record_id), 0)", "column": null,
+  "aggregate": null, "datasourceWarning": false, "hasCustomLabel": true, "label":
+  "\u0414\u043e\u043b\u044f \u043a\u0430\u0434\u0440\u043e\u0432 \u0431\u0435\u0437
+  \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f \u0433\u043e\u043b\u043e\u0432\u044b",
+  "optionName": "metric_opaq852bjo_t9ktq6p5g9"}], "all_columns": [], "percent_metrics":
+  [], "adhoc_filters": [{"clause": "WHERE", "subject": "created_date", "operator":
+  "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}], "order_by_cols":
+  [], "order_desc": true, "server_pagination": false, "server_page_length": 10, "row_limit":
+  10000, "percent_metric_calculation": "row_limit", "show_totals": false, "totals_aggregate":
+  "ORIGINAL", "table_timestamp_format": "smart_date", "include_search": false, "allow_rearrange_columns":
+  false, "allow_render_html": true, "header_groups": [], "show_cell_bars": true, "align_pn":
+  false, "color_pn": true, "comparison_color_enabled": false, "comparison_color_scheme":
+  "Green", "comparison_type": "values", "extra_form_data": {}, "dashboards": [28],
+  "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: b1b6c2db-5f11-4944-9557-e76a912c5306
+version: 1.0.0
+dataset_uuid: cc40973a-f7ba-4176-982b-4f9cd8245b8a
+tags: []
